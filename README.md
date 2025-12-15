@@ -175,6 +175,6 @@ Um nur einzelne Komponenten zu entfernen, nutzen Sie die entsprechenden `uninsta
 
 ## Chaos
 Das Framework nutzt [Chaos Mesh](https://chaos-mesh.org/) zur Durchführung von Chaos-Experimenten. Weitere Informationen zur Nutzung und Konfiguration von Chaos Mesh finden Sie in der [offiziellen Dokumentation](https://chaos-mesh.org/docs/).
-Um ein Chaos-Experiment zu erstellen, können Sie die bereitgestellten YAML-Dateien im `deploy/helm/chaos-mesh/chaos-experiments/workflows` Verzeichnis verwenden oder anpassen. 
+Um ein Chaos-Experiment zu erstellen, können Sie die bereitgestellten YAML-Dateien im `deploy/helm/chaos-mesh/chaos-experiments/workflows` Verzeichnis verwenden oder anpassen.
 Um ein Chaos-Experiment auszuführen, wenden Sie die entsprechende YAML-Datei mit `kubectl apply -f <datei>.yaml` an.
 Für die Ausführung wurden unter `scripts/chaos-experiments` Hilfsskripte bereitgestellt.
