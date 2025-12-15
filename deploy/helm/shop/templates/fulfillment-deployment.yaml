@@ -6,7 +6,7 @@ metadata:
     app.kubernetes.io/name: fulfillment-service
     app.kubernetes.io/component: backend
     app.kubernetes.io/instance: fulfillment-service
-    app.kubernetes.io/version: "{{ .Values.services.order.image.tag }}"
+    app.kubernetes.io/version: "{{ .Values.services.fulfillment.image.tag }}"
     app.kubernetes.io/part-of: shop
 spec:
   selector:
@@ -18,12 +18,12 @@ spec:
         app.kubernetes.io/name: fulfillment-service
         app.kubernetes.io/component: backend
         app.kubernetes.io/instance: fulfillment-service
-        app.kubernetes.io/version: "{{ .Values.services.order.image.tag }}"
+        app.kubernetes.io/version: "{{ .Values.services.fulfillment.image.tag }}"
         app.kubernetes.io/part-of: shop
     spec:
       containers:
         - name: fulfillment-service
-          image: "{{ .Values.services.fulfillment.image.repository }}:{{ .Values.services.order.image.tag }}"
+          image: "{{ .Values.services.fulfillment.image.repository }}:{{ .Values.services.fulfillment.image.tag }}"
           imagePullPolicy: {{ .Values.services.order.image.pullPolicy }}
           ports:
             - containerPort: 80
