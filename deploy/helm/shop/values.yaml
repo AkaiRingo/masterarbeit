@@ -11,7 +11,7 @@ services:
     type: ClusterIP
     image:
       repository: order
-      tag: latest
+      tag: latesttt
       pullPolicy: IfNotPresent
   inventory:
     type: ClusterIP

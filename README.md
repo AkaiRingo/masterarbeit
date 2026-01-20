@@ -159,14 +159,14 @@ graph LR
 ```
 
 ## Vorraussetzungen
-- [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/) <br> `scoop install kubectl` <br> `brew install kubectl`
-- [minikube](https://minikube.sigs.k8s.io/docs/) <br> `scoop install minikube` <br> `brew install minikube`
-- [helm](https://helm.sh/) <br> `scoop install helm` <br> `brew install helm`
-- [Docker](https://www.docker.com/) <br> `scoop install docker` <br> `brew install --cask docker`
-- Optional aber empfohlen: <br> [k9s](https://k9scli.io/) <br> `scoop install k9s` <br> `brew install k9s`
+- [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/) <br> Windows: `scoop install kubectl` <br> MacOS: `brew install kubectl`
+- [minikube](https://minikube.sigs.k8s.io/docs/) <br> Windows: `scoop install minikube` <br> MacOS: `brew install minikube`
+- [helm](https://helm.sh/) <br> Windows: `scoop install helm` <br> MacOS: `brew install helm`
+- [Docker](https://www.docker.com/) <br> Windows: `scoop install docker` <br> MacOS: `brew install --cask docker`
+- Optional aber empfohlen: <br> [k9s](https://k9scli.io/) <br> Windows: `scoop install k9s` <br> MacOS: `brew install k9s`
 
 ## Installation
-Für die Installation des "Frameworks" führen Sie bitte die gekenntzeichnenten Schritte 1 bis 8 unter `scripts/` aus.
+Für die Installation des "Frameworks" führen Sie bitte die Schritte 1 bis 5 unter `scripts/` aus.  
 
 ## Aufräumen
 Zum Entfernen aller Ressourcen und Löschen des Minikube-Clusters führen Sie bitte das Skript `scripts/delete-minikube-cluster.sh` aus.
